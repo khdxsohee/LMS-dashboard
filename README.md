@@ -35,6 +35,9 @@ A modern, fully responsive **Learning Management System (LMS) Dashboard** built 
 ---
 
 ## 🚀 Demo
+[Click Here for Live Demo](https://khdxsohee.web.app/projects/LMS/index.html)
+
+or
 
 Open `index.html` in any modern browser - no build process required!
 
