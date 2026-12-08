@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mentora — Learning Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23F5A524' d='M22 9 12 4 2 9l10 5 10-5z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ══════════ SIDEBAR ══════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.5"/><path d="M22 9v5"/></svg>
+      </span>
+      <span class="brand-name">Mentora</span>
+    </div>
+
+    <nav class="nav" aria-label="Main navigation">
+      <p class="nav-label">Overview</p>
+      <a href="#" class="nav-item active" data-view="Dashboard">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-view="My Courses">
+        <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5"/><path d="M8 7.5h8"/></svg>
+        <span>My Courses</span><span class="nav-count">6</span>
+      </a>
+      <a href="#" class="nav-item" data-view="Assignments">
+        <svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"/><path d="M9 11h6"/><path d="M9 15h4"/></svg>
+        <span>Assignments</span><span class="nav-count warn">3</span>
+      </a>
+      <a href="#" class="nav-item" data-view="Grades">
+        <svg viewBox="0 0 24 24"><path d="M5 20v-8"/><path d="M10 20V5"/><path d="M15 20v-6"/><path d="M20 20V9"/><path d="M3 20h18"/></svg>
+        <span>Grades</span>
+      </a>
+
+      <p class="nav-label">Engage</p>
+      <a href="#" class="nav-item" data-view="Live Classes">
+        <svg viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5"/></svg>
+        <span>Live Classes</span><span class="live-dot" title="Live now"></span>
+      </a>
+      <a href="#" class="nav-item" data-view="Discussions">
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 1 0-3.1 6.3L21 20z"/></svg>
+        <span>Discussions</span>
+      </a>
+      <a href="#" class="nav-item" data-view="Messages">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16v11H8.5L4 20z"/></svg>
+        <span>Messages</span><span class="nav-count">2</span>
+      </a>
+
+      <p class="nav-label">Account</p>
+      <a href="#" class="nav-item" data-view="Settings">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9 19 19M19 5l-2.1 2.1M7.1 16.9 5 19"/></svg>
+        <span>Settings</span>
+      </a>
+      <a href="#" class="nav-item" data-view="Help Center">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.5 2.4c-.9.4-1.1 1-1.1 1.9"/><path d="M12 17h.01"/></svg>
+        <span>Help Center</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-card">
+      <p class="sc-kicker"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg> Streak bonus</p>
+      <p class="sc-text">Learn 3 days in a row to earn <strong>+50 XP</strong>.</p>
+      <div class="sc-track"><i style="width:66%"></i></div>
+      <p class="sc-meta">2 of 3 days done</p>
+    </div>
+
+    <a href="#" class="nav-item logout" data-view="Log out">
+      <svg viewBox="0 0 24 24"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M16 8l4 4-4 4"/><path d="M20 12H10"/></svg>
+      <span>Log out</span>
+    </a>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- ══════════ MAIN ══════════ -->
+  <main class="main">
+
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <div class="crumbs">
+        <h1 class="page-title" id="greeting">Good morning, Aisha</h1>
+        <p class="page-sub"><span id="todayDate">—</span> &nbsp;·&nbsp; <span id="clock">—</span></p>
+      </div>
+
+      <div class="topbar-actions">
+        <label class="search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="text" id="searchInput" placeholder="Search courses, lessons…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+
+        <div class="streak-chip" title="12-day learning streak">
+          <svg viewBox="0 0 24 24"><path d="M12 3s5 4.2 5 9a5 5 0 0 1-10 0c0-2 .9-3.6 2-4.7 0 1.6.8 2.6 2.1 3.1C10.5 8 11.4 5.2 12 3z"/></svg>
+          12
+        </div>
+
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+          <svg class="ic-moon" viewBox="0 0 24 24"><path d="M21 13A8.5 8.5 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+          <svg class="ic-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        </button>
+
+        <div class="bell-wrap">
+          <button class="icon-btn" id="bellBtn" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10.5 20a1.7 1.7 0 0 0 3 0"/></svg>
+            <span class="badge" id="bellBadge">3</span>
+          </button>
+          <div class="dropdown" id="notifDrop">
+            <div class="dd-head"><p>Notifications</p><button id="markRead">Mark all read</button></div>
+            <a class="dd-item unread"><span class="dd-dot"></span><div><p class="dd-title">Grade posted 🎉</p><p class="dd-sub">You scored 94% on the “CSS Layouts” quiz.</p><p class="dd-time">2 min ago</p></div></a>
+            <a class="dd-item unread"><span class="dd-dot"></span><div><p class="dd-title">Live class reminder</p><p class="dd-sub">“Pandas DataFrames” starts at 4:00 PM today.</p><p class="dd-time">1 hr ago</p></div></a>
+            <a class="dd-item unread"><span class="dd-dot"></span><div><p class="dd-title">New feedback</p><p class="dd-sub">Daniel commented on your Design Tokens assignment.</p><p class="dd-time">3 hrs ago</p></div></a>
+          </div>
+        </div>
+
+        <div class="avatar-wrap">
+          <span class="avatar">AK</span>
+          <span class="avatar-meta"><strong>Aisha Khan</strong><small>Pro Learner</small></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="content">
+
+      <!-- ── Resume spotlight ── -->
+      <section class="resume reveal" id="resumePanel">
+        <div class="resume-deco" aria-hidden="true"></div>
+        <div class="resume-main">
+          <p class="resume-kicker">Continue learning</p>
+          <h2 class="resume-title" id="resumeCourse">Advanced JavaScript Patterns</h2>
+          <p class="resume-lesson" id="resumeLesson">Lesson 12 · Closures Deep Dive &nbsp;·&nbsp; 18 min left</p>
+          <div class="resume-bar"><div class="resume-fill" id="resumeFill"></div></div>
+          <div class="resume-actions">
+            <button class="btn btn-amber" id="resumeBtn">
+              <svg viewBox="0 0 24 24"><path d="M9 6l9 6-9 6z" fill="currentColor" stroke="none"/></svg> Resume lesson
+            </button>
+            <button class="btn btn-ghost" id="completeBtn">
+              <svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Mark complete
+            </button>
+          </div>
+        </div>
+        <div class="resume-ring">
+          <svg viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="54"></circle>
+            <circle class="ring-fg" cx="60" cy="60" r="54" id="ringFg"></circle>
+          </svg>
+          <div class="ring-label"><strong id="ringPct">0%</strong><span>complete</span></div>
+        </div>
+      </section>
+
+      <!-- ── Stats band ── -->
+      <section class="stats-band reveal" id="statsBand">
+        <div class="stat">
+          <div class="stat-icon pine"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5"/></svg></div>
+          <div class="stat-body">
+            <p class="stat-label">Courses in progress</p>
+            <p class="stat-value"><span data-count="4">0</span></p>
+            <p class="stat-delta up">+1 this month</p>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon amber"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div class="stat-body">
+            <p class="stat-label">Hours this week</p>
+            <p class="stat-value"><span data-count="13" data-decimals="1">0</span>h</p>
+            <p class="stat-delta up">▲ 18% vs last week</p>
+            <svg class="spark" viewBox="0 0 64 20"><polyline points="0,14 10,12 20,15 30,8 40,10 52,4 64,6"/></svg>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon coral"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"/><path d="M9 11h6"/></svg></div>
+          <div class="stat-body">
+            <p class="stat-label">Assignments due</p>
+            <p class="stat-value"><span data-count="3">0</span></p>
+            <p class="stat-delta warn">Next: Tue, 9:00 AM</p>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon blue"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4"/><path d="M12 13v4"/><path d="M8.5 21h7"/></svg></div>
+          <div class="stat-body">
+            <p class="stat-label">Avg. quiz score</p>
+            <p class="stat-value"><span data-count="92">0</span>%</p>
+            <p class="stat-delta up">+4 pts this term</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Two-column body ── -->
+      <div class="grid-main">
+
+        <div class="col-left">
+
+          <!-- Courses -->
+          <section class="panel reveal">
+            <header class="panel-head">
+              <div><h2>My Courses</h2><p class="panel-sub">6 enrolled · 1 completed</p></div>
+              <div class="tabs" id="courseTabs">
+                <button class="tab active" data-filter="all">All</button>
+                <button class="tab" data-filter="progress">In Progress</button>
+                <button class="tab" data-filter="completed">Completed</button>
+                <button class="tab" data-filter="saved">Saved</button>
+              </div>
+            </header>
+            <div class="course-grid" id="courseGrid"></div>
+            <p class="empty" id="emptyCourses" hidden>No courses match your search.</p>
+          </section>
+
+          <!-- Activity chart -->
+          <section class="panel reveal">
+            <header class="panel-head">
+              <div><h2>Learning Activity</h2><p class="panel-sub" id="activitySummary">—</p></div>
+              <div class="seg" id="periodSeg">
+                <button class="seg-btn active" data-period="week">Week</button>
+                <button class="seg-btn" data-period="month">Month</button>
+              </div>
+            </header>
+            <div class="chart-wrap">
+              <div class="chart" id="chart"></div>
+              <div class="chart-tooltip" id="chartTip"></div>
+            </div>
+            <div class="chart-foot">
+              <span><i class="legend-dot"></i> Study hours</span>
+              <span><i class="legend-dot today"></i> Today</span>
+              <span class="goal-key"><i></i> Daily goal</span>
+            </div>
+          </section>
+        </div>
+
+        <aside class="col-right">
+
+          <!-- Today -->
+          <section class="panel reveal">
+            <header class="panel-head"><div><h2>Today</h2><p class="panel-sub">Your schedule</p></div>
+              <span class="chip chip-pine"><svg viewBox="0 0 24 24" width="12"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg> Dec 8</span>
+            </header>
+            <ul class="timeline" id="timeline">
+              <li><span class="tl-time">09:00</span><span class="tl-dot pine"></span><div><p class="tl-title">Pandas DataFrames</p><p class="tl-sub">Live class · Priya Sharma</p></div></li>
+              <li><span class="tl-time">11:30</span><span class="tl-dot amber"></span><div><p class="tl-title">JS Closures Quiz</p><p class="tl-sub">Graded · 15 questions</p></div></li>
+              <li><span class="tl-time">14:00</span><span class="tl-dot blue"></span><div><p class="tl-title">Design Critique</p><p class="tl-sub">Peer review · Room B</p></div></li>
+              <li><span class="tl-time">16:30</span><span class="tl-dot coral"></span><div><p class="tl-title">Study Group</p><p class="tl-sub">Python cohort · Online</p></div></li>
+              <div class="now-line" id="nowLine"><span>Now</span></div>
+            </ul>
+          </section>
+
+          <!-- Deadlines -->
+          <section class="panel reveal">
+            <header class="panel-head"><div><h2>Upcoming</h2><p class="panel-sub">Deadlines & events</p></div></header>
+            <ul class="due-list">
+              <li><span class="due-date"><b>09</b>DEC</span><div class="due-body"><p class="due-title">Quiz — JS Closures</p><p class="due-course">Advanced JavaScript</p></div><span class="chip chip-coral">Tomorrow</span></li>
+              <li><span class="due-date"><b>10</b>DEC</span><div class="due-body"><p class="due-title">Design Tokens Doc</p><p class="due-course">UI/UX Design Systems</p></div><span class="chip chip-amber">In 2 days</span></li>
+              <li><span class="due-date"><b>11</b>DEC</span><div class="due-body"><p class="due-title">Live: Pandas Deep Dive</p><p class="due-course">Data Analysis</p></div><span class="chip chip-pine">In 3 days</span></li>
+              <li><span class="due-date"><b>15</b>DEC</span><div class="due-body"><p class="due-title">Final Exam</p><p class="due-course">Digital Marketing</p></div><span class="chip chip-line">In 7 days</span></li>
+            </ul>
+          </section>
+
+          <!-- Leaderboard -->
+          <section class="panel reveal">
+            <header class="panel-head"><div><h2>Leaderboard</h2><p class="panel-sub">This term · XP</p></div>
+              <span class="chip chip-amber"><svg viewBox="0 0 24 24" width="12"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 21h7"/></svg> Season 4</span>
+            </header>
+            <ol class="board">
+              <li class="board-row"><span class="rank r1">1</span><span class="b-av" style="--c:#7A4B00">SR</span><div class="b-name"><p>Sara Rahman</p><small>Data track</small></div><span class="b-xp">2,450</span></li>
+              <li class="board-row"><span class="rank r2">2</span><span class="b-av" style="--c:#1F6FB2">DK</span><div class="b-name"><p>David Kim</p><small>Dev track</small></div><span class="b-xp">2,310</span></li>
+              <li class="board-row"><span class="rank r3">3</span><span class="b-av" style="--c:#A24DAF">FN</span><div class="b-name"><p>Fatima Noor</p><small>Design track</small></div><span class="b-xp">2,140</span></li>
+              <li class="board-row you"><span class="rank">4</span><span class="b-av" style="--c:#0E5A4A">AK</span><div class="b-name"><p>Aisha Khan</p><small>You</small></div><span class="b-xp">1,820</span></li>
+            </ol>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="foot">Mentora LMS · Crafted for curious minds · v2.4</footer>
+    </section>
+  </main>
+</div>
+
+<div class="toast-stack" id="toastStack"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
