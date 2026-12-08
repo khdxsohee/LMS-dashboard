@@ -179,11 +179,9 @@ Contributions, issues, and feature requests are welcome!
 
 ## 📸 Screenshots
 
-*(Add screenshots here after deployment)*
-
 | Light Mode | Dark Mode |
 |------------|-----------|
-| ![Light](screenshots/light.png) | ![Dark](screenshots/dark.png) |
+| ![Light](https://github.com/user-attachments/assets/2a32d8fd-1374-49e5-9642-3b4ad307b17b) | ![Dark](https://github.com/user-attachments/assets/92e60eae-870e-4e52-b9f5-7d7ef0d2f4e6) |
 
 ---
 
